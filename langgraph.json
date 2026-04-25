@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent_rag_bdcc": "./graph.py:agent"
+  },
+  "env": "./.env"
+}
